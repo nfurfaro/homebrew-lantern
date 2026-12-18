@@ -14,7 +14,7 @@
 class Lantern < Formula
   desc "Offline zero-JS community check-in board, mutual-aid hub, and LoRa radio sync bridge"
   homepage "https://openlantern.ca"
-  version "0.1.1"
+  version "0.1.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   head do
@@ -25,22 +25,22 @@ class Lantern < Formula
   on_macos do
     on_arm do
       url "https://github.com/nfurfaro/open-lantern/releases/download/v#{version}/lantern-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "3efb833affac99224b888496cd3d4cfd6a24b4fa50170be114e08246e1c62219"
+      sha256 "6373ef41c8fe148eb3b3f17f249a77451793d66c11b497e838f27db90b101106"
     end
     on_intel do
       url "https://github.com/nfurfaro/open-lantern/releases/download/v#{version}/lantern-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "be8840ac48ce17f494036b5f389e2b2ef33b0adf72a8f1017903494d27400e18"
+      sha256 "bbac7c770096131b2c94ca846ae7c19becbf6d003dfbc60bc5ab5cdd51e87bfe"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nfurfaro/open-lantern/releases/download/v#{version}/lantern-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bad6878bd611d92c2aa15f32feef5599ac36642c401c1275527743c2729d2974"
+      sha256 "786d8a7773f17237d3e65e709e87974cb6647432e534561af3e18deac2e2c5a4"
     end
     on_intel do
       url "https://github.com/nfurfaro/open-lantern/releases/download/v#{version}/lantern-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "bdecffb8e623dc099434041afb1b1fc5469d9a066aae29e4db2778e7b6b7fd1b"
+      sha256 "d7e3e0fd45c63359a898feb7247f16db9daad1b1514644a819d036a951e86c04"
     end
   end
 
